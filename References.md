@@ -1,0 +1,34 @@
+# Refrerences
+|Topic|URL|version|
+|------|---|-----|
+|React|https://ko.reactjs.org/|v18.2.0|
+|axios|https://axios-http.com/kr/docs/intro|^1.2.2|
+|Redux-toolkit|https://redux-toolkit.js.org/|^1.9.5|
+|sass|https://sass-lang.com/|^1.64.1|
+|antd|https://4x.ant.design/|^4.24.8|
+|cross-env|https://www.npmjs.com/package/cross-env|^7.0.3|
+|dotenv|https://www.npmjs.com/package/dotenv|^16.0.3|
+|react-copy-to-clipboard|https://www.npmjs.com/package/react-copy-to-clipboard|^5.1.0|
+|react-icons|https://react-icons.github.io/react-icons/|^4.7.1|
+|react-share|https://www.npmjs.com/package/react-share/|^4.4.1|
+|Node.js|https://nodejs.org/en/| v18.8.0 |
+|Express|https://expressjs.com/|^4.18.2|
+|Sequelize|https://sequelize.org/v5/|^6.28.0|
+|sequelize-cli|https://github.com/sequelize/cli|^6.5.2|
+|MySQL|https://www.mysql.com/|v2.3.3|
+|Multer|https://www.npmjs.com/package/multer|v1.4.4|
+|cookie-parser|https://www.npmjs.com/package/cookie-parser|^1.4.6|
+|cors|https://www.npmjs.com/package/cors|^2.8.5|
+|express-session|https://www.npmjs.com/package/express-session|^1.17.3|
+|helmet|https://www.npmjs.com/package/helmet|^6.0.1|
+|hpp|https://www.npmjs.com/package/hpp|^0.2.3|
+|mysql2|https://www.npmjs.com/package/mysql2|^3.0.1|
+|passport|https://www.passportjs.org/|^0.6.0|
+|passport-facebook|https://www.passportjs.org/packages/passport-facebook/|^3.0.0|
+|passport-google-oauth20|https://www.passportjs.org/packages/passport-google-oauth20/|^2.0.0|
+|passport-kakao|https://www.passportjs.org/packages/passport-kakao/|^1.0.1|
+|passport-local|https://www.passportjs.org/packages/passport-local/|^1.0.0|
+|pm2|https://pm2.keymetrics.io/docs/usage/quick-start/|^5.3.0|
+|certbot|https://certbot.eff.org//||
+|EC2|https://aws.amazon.com/||
+|Nginx|https://www.nginx.com/||
