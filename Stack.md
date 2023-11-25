@@ -1,1 +1,10 @@
-.
+# front-end
+- React.js
+- React-Toolkit
+- SCSS
+# back-end
+- Node.js
+- Express
+- Passport.js
+- Sequelize
+- multer
