@@ -106,6 +106,7 @@
   - Route53을 이용한 도메인 통일(houseshop.shop)
   - 배포시 https 적용 
   - 프론트 서버는 S3 + cloudFront 적용 , 백엔드 서버는 EC2 + Let's encrypt + nginx(reverse proxy)
+  - 오픈 그래프, 트위터 카드, title 태그, 사이트맵 추가
 
 
     
